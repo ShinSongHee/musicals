@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Musical Log",
+  "description": "A personal diary for musical theater fans to record viewings, reviews, and photos, plus real-time musical rankings.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
